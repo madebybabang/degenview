@@ -1,3 +1,5 @@
+> **macOS Intel (`x86_64`) Fork:** Pre-built `.dmg` and `.zip` installers for Intel Macs are available in **[Releases](../../releases)**.
+
 <div align="center">
 
 # DegenView: the free, open source TradingView alternative
