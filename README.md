@@ -108,10 +108,20 @@ Get the latest build from the [releases page](https://github.com/degenview/degen
 | Platform | Install |
 | --- | --- |
 | **macOS** (Apple Silicon) | Open the `.dmg` and drag DegenView to Applications, or use Homebrew |
+| **macOS** (Intel x86_64) | Download `DegenView-macOS-Intel.dmg` from [this fork releases](../../releases) and drag to Applications |
 | **Windows** (x64 and ARM64) | Run the `-setup.exe`, or unzip the portable `.zip` |
 | **Linux** (x64 and arm64) | Use the `.tar.gz` or the Flatpak bundle |
 
 DegenView updates itself from inside the app.
+
+<details>
+<summary>macOS Intel (x86_64) notes</summary>
+
+Because the Intel `.dmg` build in this fork is unsigned, macOS Gatekeeper may block it on first launch:
+- Open **System Settings > Privacy & Security**, scroll down, and click **Open Anyway**.
+- Or run in Terminal: `xattr -cr /Applications/DegenView.app`
+
+</details>
 
 <details>
 <summary>Homebrew</summary>
